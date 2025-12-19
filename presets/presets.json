@@ -1,0 +1,34 @@
+{
+  "web_app": {
+    "Frontend": "Next.js + Tailwind",
+    "Backend": "API Routes / Edge Functions",
+    "Database": "Supabase",
+    "Auth": "Clerk",
+    "Infra": "Vercel",
+    "Constraints": [
+      "SEO-first",
+      "Auth required",
+      "Edge-friendly"
+    ]
+  },
+  "data_platform": {
+    "Ingestion": "Batch + Streaming",
+    "Storage": "Lakehouse / Delta",
+    "Compute": "Spark",
+    "Governance": "Medallion Framework",
+    "Constraints": [
+      "Schema evolution",
+      "Audit columns"
+    ]
+  },
+  "agent_system": {
+    "Orchestration": "Multi-agent",
+    "Memory": "Vector + Files",
+    "Tools": "MCP + APIs",
+    "Control": "Supervisor Agent",
+    "Constraints": [
+      "Deterministic tools",
+      "No hallucinated actions"
+    ]
+  }
+}

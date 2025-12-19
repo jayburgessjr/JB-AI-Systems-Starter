@@ -1,0 +1,29 @@
+{
+  "planner": {
+    "role": "Planning",
+    "metrics": [
+      "clarity",
+      "assumptions"
+    ]
+  },
+  "implementer": {
+    "role": "Code",
+    "metrics": [
+      "accuracy",
+      "speed"
+    ]
+  },
+  "auditor": {
+    "role": "Verification",
+    "metrics": [
+      "defects",
+      "coverage"
+    ]
+  },
+  "retro": {
+    "role": "Improvement",
+    "metrics": [
+      "rules_added"
+    ]
+  }
+}
